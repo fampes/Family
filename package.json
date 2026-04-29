@@ -1,0 +1,7 @@
+{
+  "name": "fampes",
+  "version": "1.0.0",
+  "description": "Fampes XHTTP relay for Xray / V2Ray running on Vercel Edge",
+  "private": true,
+  "license": "MIT"
+}
